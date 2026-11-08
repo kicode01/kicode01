@@ -1,23 +1,22 @@
 """
 Generates Kian's Bespoke 16-Bit Pixel Studio SVG Suite (`kicode01` Edition).
 
-Inspired by the Pixel Studio layout, upgraded with:
-  1. Built-in 5x7 Pixel Bitmap Font Engine (`pixel_text`) so `KICODE01`, HUD stats,
-     and `> PROJECTS` render as razor-sharp pixel blocks on every OS/browser.
-  2. Rich 16-Bit Developer Room (`sys-hero`, 840x340):
-     - Day/Night window with twinkling stars, crescent moon & pixel city skyline
-       (or sunny sky & drifting clouds in light mode) + diagonal window light beams
-     - Wall plaque `[ KICODE01 ]` with corner rivets + animated wall clock
-     - Warm architect desk lamp with radial light cone + steaming pixel coffee mug
-     - Widescreen monitor scrolling Kian's real `git log --oneline` commits with
-       syntax-colored repo names and a blinking green block cursor
-     - Dual bookshelves with proportional language books, pixel trophy (`26.1x`),
-       and ESP32 mini-breadboard
-     - Detailed sleeping ginger tabby pixel cat with animated rising `Z z z`
-     - Zero watermarks, 100% self-hosted in `kicode01/kicode01`
-  3. Pixel HUD Bar (`sys-hud`, 840x78) & `> PROJECTS` Header (`sys-header`, 840x36)
-  4. 2x2 Pixel Project Cards (`410x148`) featuring custom 14x14 pixel-art sprites
-     tailored to each project (Mamba snake, QR shield, AI cauldron, Retro camera).
+Upgrades in v9 (`pixel9`):
+  1. Full Uppercase + Lowercase + Symbols 5x7 Pixel Bitmap Font Engine (`pixel_text`):
+     - Every project card title (`blackmamba-lang`, `shim-platform`, `typenscrape`,
+       `meemomini`), language label (`Python`, `TypeScript`), and star/status badge
+       (`2 · 26.1X JIT`, `LIVE APP`, `1 · LIVE`) is rendered in razor-sharp 5x7
+       pixel blocks.
+     - All card descriptions use crisp monospace typography (`SF Mono` / `Consolas`)
+       so the cards match the retro terminal aesthetic 100%.
+  2. New Pixel Repository Codex (`sys-catalog`, 840x396):
+     - Replaces the wall of plain HTML bullet points inside `<details>` with an
+       authentic 16-bit Pixel Studio Codex table featuring pixel-font repo titles,
+       pixel status tags (`[MIT]`, `[LIVE]`, `[WASM]`), and crisp descriptions.
+  3. Pixel-Font Benchmarks, Pipeline & Activity Charts (`sys-benchmark`,
+     `sys-topology`, `sys-pulse`):
+     - Benchmark kernel names (`fib(32)`, `collatz(40k)`, etc.), pipeline stage
+       headers, month labels, and bar counts all use the 5x7 pixel bitmap font.
 """
 import datetime as dt
 import json
@@ -42,12 +41,13 @@ LANG_COLORS = {
 BENCH = [
     ("fib(32)", 288.62, 11.08, "26.1x"),
     ("collatz(40k)", 227.84, 8.29, "27.5x"),
-    ("mandelbrot(120x120)", 39.14, 3.37, "11.6x"),
-    ("count_primes(30k)", 22.05, 1.73, "12.7x"),
+    ("mandelbrot(120)", 39.14, 3.37, "11.6x"),
+    ("primes(30k)", 22.05, 1.73, "12.7x"),
 ]
 
-# ── 5x7 PIXEL BITMAP FONT GLYPHS ───────────────────────────────────────────────
+# ── FULL UPPER + LOWERCASE + SYMBOLS 5x7 PIXEL BITMAP FONT ─────────────────────
 FONT_5X7 = {
+    # Uppercase
     "A": ["01110", "10001", "10001", "11111", "10001", "10001", "10001"],
     "B": ["11110", "10001", "10001", "11110", "10001", "10001", "11110"],
     "C": ["01111", "10000", "10000", "10000", "10000", "10000", "01111"],
@@ -74,6 +74,34 @@ FONT_5X7 = {
     "X": ["10001", "10001", "01010", "00100", "01010", "10001", "10001"],
     "Y": ["10001", "10001", "01010", "00100", "00100", "00100", "00100"],
     "Z": ["11111", "00001", "00010", "00100", "01000", "10000", "11111"],
+    # Lowercase
+    "a": ["00000", "00000", "01110", "00001", "01111", "10001", "01111"],
+    "b": ["10000", "10000", "11110", "10001", "10001", "10001", "11110"],
+    "c": ["00000", "00000", "01111", "10000", "10000", "10000", "01111"],
+    "d": ["00001", "00001", "01111", "10001", "10001", "10001", "01111"],
+    "e": ["00000", "00000", "01110", "10001", "11111", "10000", "01111"],
+    "f": ["00110", "01000", "11110", "01000", "01000", "01000", "01000"],
+    "g": ["00000", "01111", "10001", "10001", "01111", "00001", "01110"],
+    "h": ["10000", "10000", "11110", "10001", "10001", "10001", "10001"],
+    "i": ["00100", "00000", "01100", "00100", "00100", "00100", "01110"],
+    "j": ["00010", "00000", "00110", "00010", "00010", "10010", "01100"],
+    "k": ["10000", "10000", "10010", "10100", "11000", "10100", "10010"],
+    "l": ["01100", "00100", "00100", "00100", "00100", "00100", "01110"],
+    "m": ["00000", "00000", "11010", "10101", "10101", "10001", "10001"],
+    "n": ["00000", "00000", "11110", "10001", "10001", "10001", "10001"],
+    "o": ["00000", "00000", "01110", "10001", "10001", "10001", "01110"],
+    "p": ["00000", "11110", "10001", "10001", "11110", "10000", "10000"],
+    "q": ["00000", "01111", "10001", "10001", "01111", "00001", "00001"],
+    "r": ["00000", "00000", "10110", "11001", "10000", "10000", "10000"],
+    "s": ["00000", "00000", "01111", "10000", "01110", "00001", "11110"],
+    "t": ["01000", "01000", "11110", "01000", "01000", "01001", "00110"],
+    "u": ["00000", "00000", "10001", "10001", "10001", "10011", "01101"],
+    "v": ["00000", "00000", "10001", "10001", "10001", "01010", "00100"],
+    "w": ["00000", "00000", "10001", "10001", "10101", "10101", "01010"],
+    "x": ["00000", "00000", "10001", "01010", "00100", "01010", "10001"],
+    "y": ["00000", "10001", "10001", "10001", "01111", "00001", "01110"],
+    "z": ["00000", "00000", "11111", "00010", "00100", "01000", "11111"],
+    # Digits & Symbols
     "0": ["01110", "10011", "10101", "10101", "10101", "11001", "01110"],
     "1": ["00100", "01100", "00100", "00100", "00100", "00100", "01110"],
     "2": ["01110", "10001", "00001", "00110", "01000", "10000", "11111"],
@@ -85,25 +113,42 @@ FONT_5X7 = {
     "8": ["01110", "10001", "10001", "01110", "10001", "10001", "01110"],
     "9": ["01110", "10001", "10001", "01111", "00001", "00001", "01110"],
     ".": ["00000", "00000", "00000", "00000", "00000", "01100", "01100"],
+    "·": ["00000", "00000", "00000", "01100", "01100", "00000", "00000"],
     ":": ["00000", "01100", "01100", "00000", "01100", "01100", "00000"],
     "-": ["00000", "00000", "00000", "11111", "00000", "00000", "00000"],
+    "_": ["00000", "00000", "00000", "00000", "00000", "00000", "11111"],
+    "/": ["00001", "00010", "00100", "00100", "01000", "10000", "00000"],
+    "(": ["00010", "00100", "01000", "01000", "01000", "00100", "00010"],
+    ")": ["01000", "00100", "00010", "00010", "00010", "00100", "01000"],
+    "[": ["01110", "01000", "01000", "01000", "01000", "01000", "01110"],
+    "]": ["01110", "00010", "00010", "00010", "00010", "00010", "01110"],
+    "+": ["00000", "00100", "00100", "11111", "00100", "00100", "00000"],
+    "&": ["01100", "10010", "01100", "01010", "10001", "10010", "01101"],
     ">": ["10000", "01000", "00100", "00010", "00100", "01000", "10000"],
     " ": ["00000", "00000", "00000", "00000", "00000", "00000", "00000"],
 }
 
 
-def pixel_text(x, y, s, scale=3, fill="#F8FAFC", spacing=1):
+def pixel_text(x, y, s, scale=3, fill="#F8FAFC", spacing=1, uppercase=False, anchor="start"):
     """Renders a string using crisp 5x7 bitmap pixel rectangles in a single <path>."""
-    s = str(s).upper()
+    s = str(s)
+    if uppercase:
+        s = s.upper()
+    total_w = (len(s) * (5 + spacing) - spacing) * scale if s else 0
+    if anchor == "end":
+        x = x - total_w
+    elif anchor == "middle":
+        x = x - total_w / 2.0
+
     cmds = []
     cur_x = x
     for ch in s:
-        grid = FONT_5X7.get(ch, FONT_5X7[" "])
+        grid = FONT_5X7.get(ch) or FONT_5X7.get(ch.upper(), FONT_5X7[" "])
         for r_idx, row in enumerate(grid):
             for c_idx, bit in enumerate(row):
                 if bit == "1":
-                    px = cur_x + c_idx * scale
-                    py = y + r_idx * scale
+                    px = round(cur_x + c_idx * scale, 2)
+                    py = round(y + r_idx * scale, 2)
                     cmds.append(f"M{px},{py}h{scale}v{scale}h{-scale}Z")
         cur_x += (5 + spacing) * scale
     if not cmds:
@@ -369,7 +414,7 @@ def recent_commits(n=5):
         return []
 
 
-def text(x, y, s, size=13, fill="#F1F5F9", weight="500", family=SANS,
+def text(x, y, s, size=12, fill="#F1F5F9", weight="500", family=MONO,
          anchor="start", ls=0):
     ls_attr = f' letter-spacing="{ls}"' if ls else ""
     return (f'<text x="{x}" y="{y}" font-family="{family}" font-size="{size}" '
@@ -416,7 +461,7 @@ def hero(t):
     for wx in range(0, W, 32):
         o.append(f'<rect x="{wx}" y="0" width="16" height="268" fill="{P["wall_b"]}"/>')
 
-    # Baseboard trim (y=260..268)
+    # Baseboard trim
     o.append(f'<rect x="0" y="258" width="{W}" height="10" fill="{P["baseboard"]}"/>')
     o.append(f'<rect x="0" y="258" width="{W}" height="2" fill="#0F141E"/>')
 
@@ -424,7 +469,6 @@ def hero(t):
     o.append(f'<rect x="0" y="268" width="{W}" height="72" fill="{P["floor_a"]}"/>')
     for fy in (284, 302, 320):
         o.append(f'<rect x="0" y="{fy}" width="{W}" height="2" fill="{P["floor_line"]}"/>')
-    # Alternating darker floor planks
     for px, py, pw in ((40, 268, 120), (290, 268, 150), (610, 268, 140),
                        (140, 286, 140), (460, 286, 160), (720, 286, 110),
                        (20, 304, 160), (330, 304, 180), (640, 304, 150)):
@@ -438,44 +482,34 @@ def hero(t):
     o.append(f'<rect x="{wx}" y="{wy+74}" width="{ww}" height="74" fill="{P["sky_bot"]}"/>')
 
     if t == "dark":
-        # Night mode: Pixel Crescent Moon, Twinkling Stars & Distant City Skyline
-        # Moon
         o.append(f'<rect x="{wx+116}" y="{wy+20}" width="24" height="24" fill="#FDE047"/>')
         o.append(f'<rect x="{wx+112}" y="{wy+24}" width="32" height="16" fill="#FDE047"/>')
         o.append(f'<rect x="{wx+120}" y="{wy+16}" width="16" height="32" fill="#FDE047"/>')
-        # Stars
         for sx, sy in ((22, 20), (54, 34), (88, 16), (34, 56), (104, 52), (144, 58)):
             o.append(f'<rect x="{wx+sx}" y="{wy+sy}" width="4" height="4" fill="#F8FAFC" class="zzz-float"/>')
-        # Pixel City Skyline Silhouette at bottom of window
         for bx, bh in ((6, 36), (28, 52), (52, 28), (72, 44), (100, 32), (124, 48), (146, 26)):
             o.append(f'<rect x="{wx+bx}" y="{wy+wh-bh}" width="20" height="{bh}" fill="#090D16"/>')
-            # Tiny lit city windows
             o.append(f'<rect x="{wx+bx+4}" y="{wy+wh-bh+6}" width="4" height="4" fill="#FACC15"/>')
             o.append(f'<rect x="{wx+bx+12}" y="{wy+wh-bh+14}" width="4" height="4" fill="#38BDF8"/>')
     else:
-        # Day mode: Pixel Sun & Fluffy White Clouds
         o.append(f'<rect x="{wx+112}" y="{wy+22}" width="28" height="28" fill="#FACC15"/>')
         o.append(f'<rect x="{wx+108}" y="{wy+26}" width="36" height="20" fill="#FACC15"/>')
         o.append(f'<rect x="{wx+116}" y="{wy+18}" width="20" height="36" fill="#FACC15"/>')
-        # Pixel Cloud
         o.append(f'<rect x="{wx+12}" y="{wy+26}" width="44" height="12" fill="#FFFFFF"/>')
         o.append(f'<rect x="{wx+20}" y="{wy+18}" width="24" height="8" fill="#FFFFFF"/>')
         o.append(f'<rect x="{wx+52}" y="{wy+96}" width="48" height="12" fill="#E0F2FE"/>')
         o.append(f'<rect x="{wx+62}" y="{wy+88}" width="26" height="8" fill="#E0F2FE"/>')
 
-    # Window cross-panes & wooden sill
     o.append(f'<rect x="{wx+ww//2-3}" y="{wy}" width="6" height="{wh}" fill="{P["win_frame"]}"/>')
     o.append(f'<rect x="{wx}" y="{wy+wh//2-3}" width="{ww}" height="6" fill="{P["win_frame"]}"/>')
     o.append(f'<rect x="{wx-14}" y="{wy+wh+4}" width="{ww+28}" height="10" fill="{P["win_sill"]}"/>')
     o.append(f'<rect x="{wx-14}" y="{wy+wh+12}" width="{ww+28}" height="3" fill="#3A2618"/>')
 
-    # 4. Potted Pixel Monstera Plant (left of desk, x=178, y=202)
+    # 4. Potted Pixel Monstera Plant
     px = 186
-    # Terracotta pot
     o.append(f'<rect x="{px}" y="232" width="40" height="36" fill="#9A5B32"/>')
     o.append(f'<rect x="{px-4}" y="226" width="48" height="8" fill="#B0693B"/>')
     o.append(f'<rect x="{px}" y="232" width="40" height="3" fill="#6E3D1E"/>')
-    # Stem & pixel leaves
     o.append(f'<rect x="{px+17}" y="182" width="6" height="44" fill="#15803D"/>')
     o.append(f'<rect x="{px-8}" y="204" width="26" height="10" fill="#22C55E"/>')
     o.append(f'<rect x="{px-4}" y="200" width="18" height="4" fill="#4ADE80"/>')
@@ -484,45 +518,36 @@ def hero(t):
     o.append(f'<rect x="{px-4}" y="180" width="22" height="10" fill="#22C55E"/>')
     o.append(f'<rect x="{px+12}" y="170" width="16" height="12" fill="#4ADE80"/>')
 
-    # 5. Wall Plaque `[ KICODE01 ]` above Monitor (x=330, y=42, w=180, h=42)
+    # 5. Wall Plaque `[ KICODE01 ]`
     o.append('<rect x="330" y="44" width="180" height="42" fill="#0B0F17"/>')
     o.append('<rect x="332" y="42" width="176" height="40" fill="#E2DFD7"/>')
     o.append('<rect x="335" y="45" width="170" height="34" fill="#F5F3EB"/>')
-    # Corner pixel rivets
     for rx, ry in ((338, 48), (498, 48), (338, 72), (498, 72)):
         o.append(f'<rect x="{rx}" y="{ry}" width="3" height="3" fill="#94A3B8"/>')
-    # Render `KICODE01` using our 5x7 Pixel Bitmap Font Engine!
     o.append(pixel_text(350, 52, "KICODE01", scale=3, fill="#1E2430", spacing=1))
 
-    # 6. Desk Lamp & Warm Light Cone (left side of desk)
+    # 6. Desk Lamp & Warm Light Cone
     o.append('<polygon points="292,136 244,226 340,226" fill="url(#lampGlow)"/>')
-    # Lamp arm & base
     o.append('<rect x="278" y="218" width="28" height="8" fill="#334155"/>')
     o.append('<rect x="289" y="138" width="6" height="80" fill="#475569"/>')
-    # Yellow Pixel Lamp Shade
     o.append('<rect x="270" y="122" width="44" height="16" fill="#FACC15"/>')
     o.append('<rect x="274" y="118" width="36" height="4" fill="#FEF08A"/>')
     o.append('<rect x="276" y="138" width="32" height="3" fill="#FEF9C3"/>')
 
     # 7. Center Widescreen Monitor (`$ git log --oneline`)
     mx, my, mw, mh = 306, 94, 228, 126
-    # Monitor outer bezel & stand
     o.append(f'<rect x="{mx-4}" y="{my+4}" width="{mw+8}" height="{mh}" fill="#0B0F17"/>')
     o.append(f'<rect x="{mx}" y="{my}" width="{mw}" height="{mh}" fill="#334155"/>')
     o.append(f'<rect x="{mx+4}" y="{my+4}" width="{mw-8}" height="{mh-8}" fill="#0F172A"/>')
-    # Monitor neck & base
     o.append('<rect x="408" y="220" width="24" height="10" fill="#1E293B"/>')
     o.append('<rect x="392" y="226" width="56" height="6" fill="#334155"/>')
-    # Power LED on bezel
     o.append(f'<rect x="{mx+mw-14}" y="{my+mh-3}" width="4" height="2" fill="#4ADE80"/>')
 
-    # Terminal title bar inside screen
     o.append(f'<rect x="{mx+4}" y="{my+4}" width="{mw-8}" height="12" fill="#1E293B"/>')
     o.append(f'<rect x="{mx+8}" y="{my+8}" width="4" height="4" fill="#FB7185"/>')
     o.append(f'<rect x="{mx+15}" y="{my+8}" width="4" height="4" fill="#FBBF24"/>')
     o.append(f'<rect x="{mx+22}" y="{my+8}" width="4" height="4" fill="#4ADE80"/>')
 
-    # Scrolling commit lines inside monitor (`clip-path="url(#screenClip)"`)
     o.append('<g clip-path="url(#screenClip)" shape-rendering="auto">')
     o.append('<g class="log-scroll">')
     commits = STATS.get("cross_repo_commits", [])
@@ -552,52 +577,45 @@ def hero(t):
     o.append('</g>')
     o.append('</g>')
 
-    # 8. Steaming White Pixel Mug on Right of Desk (x=548, y=206)
+    # 8. Steaming White Pixel Mug
     o.append('<rect x="548" y="206" width="20" height="20" fill="#F8FAFC"/>')
     o.append('<rect x="548" y="222" width="20" height="4" fill="#CBD5E1"/>')
     o.append('<rect x="568" y="210" width="6" height="4" fill="#F8FAFC"/>')
     o.append('<rect x="570" y="214" width="4" height="6" fill="#F8FAFC"/>')
     o.append('<rect x="568" y="218" width="6" height="4" fill="#F8FAFC"/>')
-    # Animated Steam wisps
     o.append('<g class="steam">')
     o.append('<rect x="553" y="196" width="3" height="6" fill="#94A3B8" opacity="0.6"/>')
     o.append('<rect x="560" y="192" width="3" height="8" fill="#94A3B8" opacity="0.5"/>')
     o.append('</g>')
 
-    # 9. Wooden Desk & Ergonomic Chair (x=256, y=226, w=336)
-    # Desk tabletop
+    # 9. Wooden Desk & Chair
     o.append('<rect x="256" y="226" width="336" height="12" fill="#6E472B"/>')
     o.append('<rect x="256" y="236" width="336" height="4" fill="#4A2E1B"/>')
-    # Desk legs
     o.append('<rect x="272" y="240" width="12" height="32" fill="#52341E"/>')
     o.append('<rect x="568" y="240" width="12" height="32" fill="#52341E"/>')
-    # Office Chair silhouette in center
     o.append('<rect x="444" y="182" width="10" height="44" fill="#1E293B"/>')
     o.append('<rect x="412" y="240" width="46" height="8" fill="#1E293B"/>')
     o.append('<rect x="430" y="248" width="10" height="24" fill="#0F172A"/>')
     o.append('<rect x="416" y="268" width="38" height="4" fill="#1E293B"/>')
 
-    # 10. Right Wall Clock (x=668, y=56)
+    # 10. Right Wall Clock
     cx, cy = 678, 72
     o.append(f'<rect x="{cx-22}" y="{cy-22}" width="44" height="44" rx="22" fill="#0F172A" shape-rendering="auto"/>')
     o.append(f'<rect x="{cx-18}" y="{cy-18}" width="36" height="36" rx="18" fill="#F5F3EB" shape-rendering="auto"/>')
-    # Clock hands (10:10)
     o.append(f'<line x1="{cx}" y1="{cy}" x2="{cx-8}" y2="{cy-6}" stroke="#1E293B" stroke-width="3" stroke-linecap="round" shape-rendering="auto"/>')
     o.append(f'<line x1="{cx}" y1="{cy}" x2="{cx+10}" y2="{cy-7}" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round" shape-rendering="auto"/>')
     o.append(f'<circle cx="{cx}" cy="{cy}" r="2.5" fill="#EF4444" shape-rendering="auto"/>')
 
-    # 11. Right Language Bookshelves (x=612, y=156 & y=208)
-    # Top shelf plank
+    # 11. Right Language Bookshelves
     o.append('<rect x="608" y="156" width="164" height="8" fill="#6E472B"/>')
     o.append('<rect x="608" y="162" width="164" height="3" fill="#4A2E1B"/>')
-    # Language books on top shelf: Python, TypeScript, HTML, JS, C/LLVM, WASM
     books = [
-        (616, 42, 18, "#E05D44", "#F8FAFC"),  # Systems / Red
-        (636, 34, 16, "#FACC15", "#1E293B"),  # JS / Gold
-        (654, 38, 18, "#3178C6", "#93C5FD"),  # TypeScript / Blue
-        (674, 32, 15, "#3572A5", "#FDE047"),  # Python / Blue-Gold
-        (691, 36, 16, "#16A34A", "#86EFAC"),  # LLVM / Emerald
-        (709, 30, 14, "#7C3AED", "#DDD6FE"),  # WASM / Purple
+        (616, 42, 18, "#E05D44", "#F8FAFC"),
+        (636, 34, 16, "#FACC15", "#1E293B"),
+        (654, 38, 18, "#3178C6", "#93C5FD"),
+        (674, 32, 15, "#3572A5", "#FDE047"),
+        (691, 36, 16, "#16A34A", "#86EFAC"),
+        (709, 30, 14, "#7C3AED", "#DDD6FE"),
     ]
     for bx, bh, bw, bcol, spine_col in books:
         by = 156 - bh
@@ -605,45 +623,36 @@ def hero(t):
         o.append(f'<rect x="{bx+3}" y="{by+6}" width="{bw-6}" height="4" fill="{spine_col}"/>')
         o.append(f'<rect x="{bx}" y="{by}" width="2" height="{bh}" fill="#000000" opacity="0.18"/>')
 
-    # Little Gold Pixel Trophy on right of top shelf
     o.append('<rect x="742" y="136" width="16" height="12" fill="#FACC15"/>')
     o.append('<rect x="747" y="148" width="6" height="4" fill="#EAB308"/>')
     o.append('<rect x="744" y="152" width="12" height="4" fill="#9A5B32"/>')
 
-    # Bottom shelf plank
     o.append('<rect x="608" y="206" width="164" height="8" fill="#6E472B"/>')
     o.append('<rect x="608" y="212" width="164" height="3" fill="#4A2E1B"/>')
-    # Mini Hardware / Server Box on bottom shelf with blinking status LED
     o.append('<rect x="622" y="190" width="44" height="16" fill="#1E293B"/>')
     o.append('<rect x="628" y="196" width="4" height="4" fill="#4ADE80" class="cursor"/>')
     o.append('<rect x="636" y="196" width="4" height="4" fill="#38BDF8"/>')
 
-    # 12. Sleeping Ginger Pixel Cat on Floor (`x=606, y=248`) + Animated `Z z z`
+    # 12. Sleeping Ginger Pixel Cat + Animated `Z z z`
     cx, cy = 608, 250
-    # Cat tail, body, head, and ears
     o.append(f'<rect x="{cx}" y="{cy+12}" width="18" height="6" fill="#D97706"/>')
     o.append(f'<rect x="{cx+16}" y="{cy+4}" width="42" height="16" fill="#F59E0B"/>')
     o.append(f'<rect x="{cx+24}" y="{cy+4}" width="6" height="8" fill="#D97706"/>')
     o.append(f'<rect x="{cx+36}" y="{cy+4}" width="6" height="8" fill="#D97706"/>')
     o.append(f'<rect x="{cx+52}" y="{cy-4}" width="20" height="20" fill="#F59E0B"/>')
-    # Ears
     o.append(f'<rect x="{cx+52}" y="{cy-10}" width="6" height="6" fill="#D97706"/>')
     o.append(f'<rect x="{cx+66}" y="{cy-10}" width="6" height="6" fill="#D97706"/>')
-    # Closed sleeping eyes & pink nose
     o.append(f'<rect x="{cx+56}" y="{cy+4}" width="4" height="2" fill="#451A03"/>')
     o.append(f'<rect x="{cx+64}" y="{cy+4}" width="4" height="2" fill="#451A03"/>')
     o.append(f'<rect x="{cx+61}" y="{cy+7}" width="3" height="2" fill="#FB7185"/>')
-    # Paws
     o.append(f'<rect x="{cx+70}" y="{cy+14}" width="8" height="6" fill="#FDE68A"/>')
 
-    # Floating Pixel `Z` above sleeping cat
     o.append('<g class="zzz-float">')
     o.append(pixel_text(692, 218, "Z", scale=2, fill="#64748B"))
     o.append(pixel_text(706, 202, "Z", scale=2.5, fill="#94A3B8"))
     o.append('</g>')
 
     o.append('</g>')
-    # Outer crisp rounded frame
     o.append(f'<rect x="2" y="2" width="{W-4}" height="{H-4}" rx="16" stroke="{P["card_border"]}" stroke-width="2" fill="none"/>')
     o.append("</svg>")
     return "".join(o)
@@ -664,7 +673,7 @@ def pixel_hud(t):
     items = [
         (56, str(STATS.get("commits", 613)), "COMMITS", P["text"]),
         (264, str(STATS.get("public_repos", 28)), "PUBLIC REPOS", P["text"]),
-        (468, str(STATS.get("total_stars", 12)), "STARS", P["text"]),
+        (484, str(STATS.get("total_stars", 12)), "STARS", P["text"]),
         (658, f"{STATS.get('longest_streak', 12)}D", "BEST STREAK", P["green"]),
     ]
     for ix, val, lbl, col in items:
@@ -687,14 +696,13 @@ def pixel_header(t):
     ]
     o.append(pixel_text(6, 10, ">", scale=2.6, fill=P["green"]))
     o.append(pixel_text(30, 10, "PROJECTS", scale=2.6, fill=P["green"], spacing=1))
-    # Dotted pixel scanline stretching across
     o.append(f'<line x1="190" y1="19" x2="{W-4}" y2="19" stroke="{P["card_border"]}" stroke-width="2" stroke-dasharray="3 5"/>')
     o.append("</svg>")
     return "".join(o)
 
 
 # ==============================================================================
-# HELPER FOR 2x2 PIXEL PROJECT CARDS (`410 x 148`)
+# HELPER FOR 2x2 PIXEL PROJECT CARDS (`410 x 148` — Pixel Font Titles & Tags!)
 # ==============================================================================
 def _project_card(t, title_str, desc_lines, stars_str, lang_str, badge_bg,
                   badge_border, sprite_grid, sprite_pal):
@@ -709,18 +717,18 @@ def _project_card(t, title_str, desc_lines, stars_str, lang_str, badge_bg,
     # Left 72x72 Pixel Icon Badge
     bx, by, bw, bh = 20, 24, 72, 72
     o.append(f'<rect x="{bx}" y="{by}" width="{bw}" height="{bh}" rx="10" fill="{badge_bg}" stroke="{badge_border}" stroke-width="1.5"/>')
-    # Render 12x12 pixel sprite inside badge (scale=4 -> 48x48 centered at bx+12, by+12)
     o.append(draw_sprite(bx + 12, by + 12, 4, sprite_grid, sprite_pal))
 
-    # Right text column
+    # Right text column: Title in crisp 5x7 Pixel Bitmap Font!
     tx = 110
-    o.append(text(tx, 38, title_str, size=15, fill=P["text"], weight="700", family=SANS))
-    for idx, line in enumerate(desc_lines[:3]):
-        o.append(text(tx, 60 + idx * 17, line, size=12, fill=P["sub"], weight="400", family=SANS))
+    o.append(pixel_text(tx, 24, title_str, scale=2.1, fill=P["text"], spacing=1))
 
-    # Bottom row: Pixel star + count on left, language on right
+    # Description in crisp terminal monospace
+    for idx, line in enumerate(desc_lines[:3]):
+        o.append(text(tx, 58 + idx * 17, line, size=11.5, fill=P["sub"], weight="400", family=MONO))
+
+    # Bottom row: Pixel star + status in green pixel font, language in right-aligned pixel font!
     sy = 126
-    # 5x5 pixel star icon in green
     star_grid = [
         "..G..",
         ".GGG.",
@@ -729,8 +737,8 @@ def _project_card(t, title_str, desc_lines, stars_str, lang_str, badge_bg,
         "G...G",
     ]
     o.append(draw_sprite(tx, sy - 10, 2.2, star_grid, {"G": P["green"]}))
-    o.append(pixel_text(tx + 18, sy - 10, stars_str, scale=1.7, fill=P["green"], spacing=1))
-    o.append(text(W - 22, sy, lang_str, size=11.5, fill=P["muted"], weight="500", family=MONO, anchor="end"))
+    o.append(pixel_text(tx + 18, sy - 10, stars_str, scale=1.6, fill=P["green"], spacing=1))
+    o.append(pixel_text(W - 20, sy - 10, lang_str, scale=1.5, fill=P["muted"], spacing=1, anchor="end"))
 
     o.append("</svg>")
     return "".join(o)
@@ -757,11 +765,11 @@ def card_mamba(t):
         t,
         "blackmamba-lang",
         [
-            "Black Mamba (.bmb) v2.1 — High-speed,",
-            "zero-cost Python compiler to native",
-            "x86-64, WASM & WebGPU (26.1x faster).",
+            "Black Mamba (.bmb) v2.1 — Zero-cost",
+            "Python compiler to native x86-64,",
+            "WASM & WebGPU (26.1x faster).",
         ],
-        "2  ·  26.1X JIT",
+        "2 · 26.1X JIT",
         "Python",
         "#0D2622",
         "#164E43",
@@ -793,7 +801,7 @@ def card_shim(t):
         [
             "Cryptographic credential platform",
             "with instant QR verification, font-",
-            "metric kerning, and attendee wallets.",
+            "metric kerning & attendee wallets.",
         ],
         "LIVE APP",
         "TypeScript",
@@ -826,7 +834,7 @@ def card_typenscrape(t):
         "typenscrape",
         [
             "Offline-first recipe PWA — 16-chunk",
-            "IndexedDB catalog and LLM generation",
+            "IndexedDB catalog & LLM generation",
             "with Groq-to-Gemini failover.",
         ],
         "LIVE APP",
@@ -861,9 +869,9 @@ def card_meemomini(t):
         [
             "Browser photo booth PWA — MediaPipe",
             "WASM background removal (18 ms), AR",
-            "filters, GIF/MP4 export, QR sharing.",
+            "filters, GIF/MP4 & QR sharing.",
         ],
-        "1  ·  LIVE",
+        "1 · LIVE",
         "TypeScript",
         "#112236",
         "#1E3E62",
@@ -873,7 +881,59 @@ def card_meemomini(t):
 
 
 # ==============================================================================
-# 05 / COMPILER PIPELINE (Pixel Studio Style — 840 x 168)
+# 04B / PIXEL REPOSITORY CODEX (`sys-catalog`, 840 x 404 — Replaces HTML wall!)
+# ==============================================================================
+def pixel_catalog(t):
+    W, H = 840, 404
+    P = THEMES[t]
+    o = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" '
+        f'viewBox="0 0 {W} {H}" fill="none" role="img">',
+        f'<rect x="1.5" y="1.5" width="{W-3}" height="{H-3}" rx="12" fill="{P["card_bg"]}" stroke="{P["card_border"]}" stroke-width="1.5"/>',
+    ]
+
+    # Section 1: AI Agent & Verification Engines
+    o.append(pixel_text(24, 20, "> AI AGENT & VERIFICATION ENGINES", scale=1.9, fill=P["green"], spacing=1))
+    o.append(pixel_text(W - 24, 22, "[PYTHON · MIT]", scale=1.5, fill=P["muted"], spacing=1, anchor="end"))
+
+    ai_repos = [
+        ("llm-distiller", "Cognitive-to-deterministic compiler turning prompts into sub-ms code", "[COMPILER]"),
+        ("agent-immune-system", "Evolutionary genetic jailbreak fuzzer & AST tool execution firewall", "[SECURITY]"),
+        ("spec-weaver", "Mathematical state-space model checker & formal invariant proof engine", "[PROOFS]"),
+        ("data-time-machine", "Zero-downtime DB migration & cryptographic Merkle-tree parity engine", "[MERKLE]"),
+        ("code-archeologist", "Legacy decompilation, memory-safe WASM sandboxer & mutation fuzzer", "[SANDBOX]"),
+        ("code-dissolver", "AST static call-graph reachability & production telemetry tree-shaker", "[AST]"),
+    ]
+    for idx, (r_name, r_desc, tag_str) in enumerate(ai_repos):
+        ry = 44 + idx * 30
+        o.append(f'<rect x="22" y="{ry}" width="{W-44}" height="25" rx="5" fill="{P["card_inner"]}" stroke="{P["card_border"]}" stroke-width="1"/>')
+        o.append(pixel_text(34, ry + 7, r_name, scale=1.55, fill=P["cyan"], spacing=1))
+        o.append(text(244, ry + 16, r_desc, size=11, fill=P["sub"], family=MONO))
+        o.append(pixel_text(W - 34, ry + 8, tag_str, scale=1.4, fill=P["green"], spacing=1, anchor="end"))
+
+    # Section 2: WebGL2, OS, IoT & NLP Systems
+    o.append(pixel_text(24, 240, "> WEBGL2, OS, HARDWARE & NLP SYSTEMS", scale=1.9, fill=P["amber"], spacing=1))
+    o.append(pixel_text(W - 24, 242, "[LIVE DEPLOYMENTS]", scale=1.5, fill=P["muted"], spacing=1, anchor="end"))
+
+    sys_repos = [
+        ("nanobit", "Interactive 3D particle dust & optical depth gallery (WebGL2 + Depth AI)", "[LIVE · GPU]"),
+        ("toccata-os", "Browser-based operating system environment & window manager", "[LIVE · OS]"),
+        ("voltsense-iot", "ESP32 occupancy-driven power monitor with isolated cloud push keys", "[LIVE · IOT]"),
+        ("klyph-txt", "Closed-loop beam-search text engine over 50k+ SymSpell & WordNet rules", "[NLP ENGINE]"),
+    ]
+    for idx, (r_name, r_desc, tag_str) in enumerate(sys_repos):
+        ry = 264 + idx * 30
+        o.append(f'<rect x="22" y="{ry}" width="{W-44}" height="25" rx="5" fill="{P["card_inner"]}" stroke="{P["card_border"]}" stroke-width="1"/>')
+        o.append(pixel_text(34, ry + 7, r_name, scale=1.55, fill=P["amber"], spacing=1))
+        o.append(text(244, ry + 16, r_desc, size=11, fill=P["sub"], family=MONO))
+        o.append(pixel_text(W - 34, ry + 8, tag_str, scale=1.4, fill=P["purple"], spacing=1, anchor="end"))
+
+    o.append("</svg>")
+    return "".join(o)
+
+
+# ==============================================================================
+# 05 / COMPILER PIPELINE (Pixel Font Headers & Stages — 840 x 168)
 # ==============================================================================
 def topology(t):
     W, H = 840, 168
@@ -885,13 +945,13 @@ def topology(t):
     ]
 
     o.append(pixel_text(24, 20, "> COMPILER PIPELINE", scale=2, fill=P["green"], spacing=1))
-    o.append(text(W - 24, 32, "Black Mamba v2.1  ·  Python → x86-64, WASM & WebGPU", size=12, fill=P["sub"], family=MONO, anchor="end"))
+    o.append(pixel_text(W - 24, 22, "BLACK MAMBA V2.1", scale=1.6, fill=P["sub"], spacing=1, anchor="end"))
 
     stages = [
         ("01 PARSE", "AST + Indent", "Unboxed structs", P["cyan"]),
         ("02 C3 MRO", "Diamond Graph", "0.42 ms resolve", P["purple"]),
         ("03 HM TYPES", "Static Solver", "1-cycle vtables", P["amber"]),
-        ("04 LLVM 18", "Tail-Call Pass", "5M → 0 frames", P["rose"]),
+        ("04 LLVM 18", "Tail-Call Pass", "5M -> 0 frames", P["rose"]),
         ("05 TARGETS", "x86-64 & SPIR-V", "WASM + WebGPU", P["green"]),
     ]
     sw = 148
@@ -900,18 +960,18 @@ def topology(t):
         sx = 24 + i * (sw + gap)
         sy = 46
         o.append(f'<rect x="{sx:.1f}" y="{sy}" width="{sw}" height="78" rx="8" fill="{P["card_inner"]}" stroke="{P["card_border"]}" stroke-width="1.2"/>')
-        o.append(text(sx + 14, sy + 24, st, size=11, fill=col, weight="700", family=MONO))
-        o.append(text(sx + 14, sy + 45, l1, size=13, fill=P["text"], weight="600"))
+        o.append(pixel_text(sx + 14, sy + 14, st, scale=1.55, fill=col, spacing=1))
+        o.append(text(sx + 14, sy + 45, l1, size=12.5, fill=P["text"], weight="600", family=MONO))
         o.append(text(sx + 14, sy + 63, l2, size=11, fill=P["sub"], family=MONO))
 
     o.append(text(24, 148, "v2.1 includes in-browser WASM compiler, Jupyter kernel, WebGPU/SPIR-V backend & 0.4 ms serverless deploy.",
-                  size=12, fill=P["sub"]))
+                  size=11.5, fill=P["sub"], family=MONO))
     o.append("</svg>")
     return "".join(o)
 
 
 # ==============================================================================
-# 06 / BENCHMARK SUITE (Pixel Studio Style — 840 x 212)
+# 06 / BENCHMARK SUITE (Pixel Font Kernel Names & Multipliers — 840 x 212)
 # ==============================================================================
 def benchmark(t):
     W, H = 840, 212
@@ -923,29 +983,29 @@ def benchmark(t):
     ]
 
     o.append(pixel_text(24, 20, "> SPEED BENCHMARKS", scale=2, fill=P["green"], spacing=1))
-    o.append(text(W - 24, 32, "Black Mamba JIT vs. CPython 3.14 (lower is faster)", size=12, fill=P["sub"], family=MONO, anchor="end"))
+    o.append(pixel_text(W - 24, 22, "JIT VS CPYTHON 3.14", scale=1.6, fill=P["sub"], spacing=1, anchor="end"))
 
     for i, (k_name, py_t, bm_t, ratio) in enumerate(BENCH):
         ry = 50 + i * 38
-        o.append(text(24, ry + 20, k_name, size=13, fill=P["text"], weight="600", family=MONO))
+        o.append(pixel_text(24, ry + 9, k_name, scale=1.65, fill=P["text"], spacing=1))
 
-        bx = 200
-        max_w = 330
+        bx = 215
+        max_w = 315
         bw_py = max(int((py_t / 300.0) * max_w), 24)
         bw_bm = max(int((bm_t / 300.0) * max_w), 12)
 
         o.append(f'<rect x="{bx}" y="{ry+5}" width="{bw_py}" height="7" fill="{P["card_border"]}" shape-rendering="crispEdges"/>')
         o.append(f'<rect x="{bx}" y="{ry+16}" width="{bw_bm}" height="8" fill="{P["green"]}" shape-rendering="crispEdges"/>')
 
-        o.append(text(555, ry + 20, f"{bm_t:.2f} ms vs {py_t:.1f} ms", size=12, fill=P["sub"], family=MONO))
-        o.append(pixel_text(W - 102, ry + 8, ratio, scale=2, fill=P["green"], spacing=1))
+        o.append(text(555, ry + 20, f"{bm_t:.2f} ms vs {py_t:.1f} ms", size=11.5, fill=P["sub"], family=MONO))
+        o.append(pixel_text(W - 24, ry + 8, ratio, scale=2, fill=P["green"], spacing=1, anchor="end"))
 
     o.append("</svg>")
     return "".join(o)
 
 
 # ==============================================================================
-# 07 / 12-MONTH CONTRIBUTION CHART (Pixel Studio Style — 840 x 190)
+# 07 / 12-MONTH CONTRIBUTION CHART (Pixel Font Counts & Months — 840 x 190)
 # ==============================================================================
 def bars(t):
     W, H = 840, 190
@@ -957,8 +1017,8 @@ def bars(t):
     ]
 
     o.append(pixel_text(24, 20, "> ACTIVITY LOG", scale=2, fill=P["green"], spacing=1))
-    o.append(text(W - 24, 32, f"{STATS.get('total_contributions', 557)} contributions  ·  {STATS.get('active_days', 30)} active days",
-                  size=12, fill=P["sub"], family=MONO, anchor="end"))
+    o.append(pixel_text(W - 24, 22, f"{STATS.get('total_contributions', 632)} CONTRIBUTIONS · {STATS.get('active_days', 34)} DAYS",
+                        scale=1.55, fill=P["sub"], spacing=1, anchor="end"))
 
     base_y = 152
     o.append(f'<line x1="24" y1="{base_y}" x2="{W-24}" y2="{base_y}" stroke="{P["card_border"]}" stroke-width="1.5"/>')
@@ -981,10 +1041,10 @@ def bars(t):
             fill_c = P["green"] if count == max_c else (P["cyan"] if count > 0 else P["card_border"])
             o.append(f'<rect x="{bx:.1f}" y="{by}" width="{bar_w}" height="{bh}" fill="{fill_c}" shape-rendering="crispEdges"/>')
 
-            month_lbl = dt.date.fromisoformat(d["month"] + "-01").strftime("%b")
-            o.append(text(bx + bar_w / 2, base_y + 20, month_lbl, size=11, fill=P["muted"], family=MONO, anchor="middle"))
+            month_lbl = dt.date.fromisoformat(d["month"] + "-01").strftime("%b").upper()
+            o.append(pixel_text(bx + bar_w / 2, base_y + 10, month_lbl, scale=1.4, fill=P["muted"], spacing=1, anchor="middle"))
             if count > 0:
-                o.append(text(bx + bar_w / 2, by - 7, str(count), size=11.5, fill=P["text"], weight="700", family=MONO, anchor="middle"))
+                o.append(pixel_text(bx + bar_w / 2, by - 14, str(count), scale=1.5, fill=P["text"], spacing=1, anchor="middle"))
 
     o.append("</svg>")
     return "".join(o)
@@ -1024,7 +1084,7 @@ def telemetry(t):
         sy = 46 + i * 36
         o.append(f'<rect x="24" y="{sy}" width="{W-48}" height="30" rx="6" fill="{P["card_inner"]}" stroke="{P["card_border"]}" stroke-width="1"/>')
         o.append(text(38, sy + 20, "@" + s.get("sender", ""), size=12, fill=P["green"], weight="600", family=MONO))
-        o.append(text(210, sy + 20, s.get("org", ""), size=12, fill=P["text"], weight="500"))
+        o.append(text(210, sy + 20, s.get("org", ""), size=12, fill=P["text"], weight="500", family=MONO))
         o.append(text(440, sy + 20, s.get("focus", ""), size=12, fill=P["sub"], family=MONO))
         o.append(text(W - 38, sy + 20, s.get("timestamp", "")[:10], size=11.5, fill=P["muted"], family=MONO, anchor="end"))
 
@@ -1077,7 +1137,7 @@ def update_readme(S, commits, pulse_commits=None):
         parts = []
         for lang, cnt in sorted(lang_counts.items(), key=lambda x: (-x[1], x[0])):
             q_lang = quote(f"language:{lang}")
-            parts.append(f"[`{lang}`](https://github.com/{LOGIN}?tab=repositories&q={q_lang}) {cnt}")
+            parts.append(f"[`{lang}`](https://github.com/{LOGIN}?tab=repositories&q={q_lang}) `{cnt}`")
         md = _replace_block(md, "langs", " &nbsp;·&nbsp; ".join(parts))
 
     tp = os.path.join(ROOT, "telemetry.json")
@@ -1114,6 +1174,7 @@ def main():
         "card-shim": card_shim,
         "card-typenscrape": card_typenscrape,
         "card-meemomini": card_meemomini,
+        "sys-catalog": pixel_catalog,
         "sys-topology": topology,
         "sys-benchmark": benchmark,
         "sys-signal": telemetry,
