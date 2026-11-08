@@ -3,38 +3,10 @@
   "name": null,
   "bio": "Computer Engineering student adept in software dev, system design, and teamwork. Eager to apply skills to build user-friendly apps and gain industry experience.",
   "created_at": "2023-11-14T14:34:31Z",
-  "public_repos": 27,
+  "public_repos": 28,
   "followers": 2,
-  "total_stars": 11,
+  "total_stars": 12,
   "days": [
-    [
-      "2025-11-02",
-      0
-    ],
-    [
-      "2025-11-03",
-      0
-    ],
-    [
-      "2025-11-04",
-      0
-    ],
-    [
-      "2025-11-05",
-      0
-    ],
-    [
-      "2025-11-06",
-      0
-    ],
-    [
-      "2025-11-07",
-      0
-    ],
-    [
-      "2025-11-08",
-      0
-    ],
     [
       "2025-11-09",
       0
@@ -1473,14 +1445,34 @@
     ],
     [
       "2026-11-03",
-      31
+      43
+    ],
+    [
+      "2026-11-04",
+      0
+    ],
+    [
+      "2026-11-05",
+      16
+    ],
+    [
+      "2026-11-06",
+      1
+    ],
+    [
+      "2026-11-07",
+      8
+    ],
+    [
+      "2026-11-08",
+      38
     ]
   ],
   "lang_counts": {
-    "Python": 10,
-    "JavaScript": 2,
+    "Python": 11,
     "TypeScript": 5,
     "HTML": 4,
+    "JavaScript": 2,
     "CSS": 1,
     "Jupyter Notebook": 1
   },
@@ -1500,56 +1492,152 @@
   },
   "cross_repo_commits": [
     {
+      "repo": "blackmamba-lang",
+      "sha": "2195fbe",
+      "msg": "feat(web): add full-stack reactive web framework mamba.web, bmb web CLI, and live cloud telemetry dashboard",
+      "date": "2026-11-08"
+    },
+    {
+      "repo": "blackmamba-lang",
+      "sha": "60b23d9",
+      "msg": "fix(inquisitor): add cp1252-safe print in terminal interview mode",
+      "date": "2026-11-08"
+    },
+    {
+      "repo": "nanobit",
+      "sha": "f03a79b",
+      "msg": "test(audit): optimize screenshot compositor fallback timeout to prevent stalls",
+      "date": "2026-11-07"
+    },
+    {
+      "repo": "nanobit",
+      "sha": "2420034",
+      "msg": "fix(substrate): synchronize ink class state on plate toggle for instant visual response",
+      "date": "2026-11-07"
+    },
+    {
+      "repo": "shim-platform",
+      "sha": "f5593ac",
+      "msg": "feat(validate): add live camera scanner & photo capture alongside image/PDF upload",
+      "date": "2026-11-07"
+    },
+    {
+      "repo": "shim-platform",
+      "sha": "146a122",
+      "msg": "fix(ui): prevent Status column and Issue Now button from wrapping/clipping in EventDetailsClient",
+      "date": "2026-11-07"
+    },
+    {
+      "repo": "typenscrape",
+      "sha": "4c6dbce",
+      "msg": "fix(ci): support process.env for CI runners and gracefully handle missing .env",
+      "date": "2026-11-07"
+    },
+    {
       "repo": "code-dissolver",
       "sha": "3ca4e68",
       "msg": "feat: add automated AST stale feature flag inliner and branch pruner",
       "date": "2026-11-03"
-    },
-    {
-      "repo": "code-archeologist",
-      "sha": "e09c194",
-      "msg": "feat: add coverage-guided corpus evolution and seed accumulator",
-      "date": "2026-11-03"
-    },
-    {
-      "repo": "data-time-machine",
-      "sha": "ea07fe9",
-      "msg": "feat: add adaptive replica lag rate-limiting and throughput controller",
-      "date": "2026-11-03"
-    },
-    {
-      "repo": "spec-weaver",
-      "sha": "61a76b3",
-      "msg": "feat: add continuous invariant discovery and mining engine",
-      "date": "2026-11-03"
-    },
-    {
-      "repo": "agent-immune-system",
-      "sha": "eb27420",
-      "msg": "feat: add automated adversarial vaccine generator and reverse-shell blocker",
-      "date": "2026-11-03"
-    },
-    {
-      "repo": "llm-distiller",
-      "sha": "3f2edb6",
-      "msg": "feat: add continuous trace ingestion and self-training loop",
-      "date": "2026-11-03"
-    },
-    {
-      "repo": "toccata-os",
-      "sha": "4f39b34",
-      "msg": "docs: state project status as under active development",
-      "date": "2026-11-03"
-    },
-    {
-      "repo": "blackmamba-lang",
-      "sha": "b97839a",
-      "msg": "feat(v2.1): Pillar 0 (In-Browser WASM Compiler, Jupyter Kernel, WebGPU/SPIR-V Backend, 0.4ms Serverless Deploy) + Consumer Playground Speed Duel",
-      "date": "2026-10-30"
     }
   ],
-  "generated": "2026-11-03",
+  "generated": "2026-11-08",
   "repos": [
+    {
+      "name": "blackmamba-lang",
+      "description": "Black Mamba (.bmb) — High-speed, zero-cost-abstraction programming language solving Python's speed limits. Write like Python, execute like C, compile anywhere.",
+      "language": "Python",
+      "stars": 2,
+      "homepage": "https://github.com/kicode01/blackmamba-lang",
+      "topics": [
+        "compiler",
+        "jit",
+        "performance",
+        "programming-language",
+        "python",
+        "systems-programming",
+        "webassembly",
+        "x86-64",
+        "zero-cost-abstractions"
+      ],
+      "pushed_at": "2026-11-08T01:42:57Z",
+      "license": "MIT"
+    },
+    {
+      "name": "typenscrape",
+      "description": "Mobile-first recipe app — offline searchable database in IndexedDB, Spoonacular lookup, and LLM generation with Groq-to-Gemini fallback.",
+      "language": "TypeScript",
+      "stars": 0,
+      "homepage": "https://typenscrape.web.app/",
+      "topics": [
+        "firebase",
+        "indexeddb",
+        "llm",
+        "pwa",
+        "react",
+        "typescript",
+        "vite"
+      ],
+      "pushed_at": "2026-11-07T17:03:51Z",
+      "license": "MIT"
+    },
+    {
+      "name": "nanobit",
+      "description": "Interactive 3D particle dust & optical depth gallery powered by WebGL2 and monocular depth AI",
+      "language": "HTML",
+      "stars": 1,
+      "homepage": "https://nanobit.vercel.app",
+      "topics": [
+        "creative-coding",
+        "depth-anything",
+        "generative-art",
+        "gpgpu",
+        "optical-depth",
+        "particle-system",
+        "webgl2"
+      ],
+      "pushed_at": "2026-11-07T16:48:44Z",
+      "license": "NOASSERTION"
+    },
+    {
+      "name": "shim-platform",
+      "description": "Cryptographic credential platform with instant verification, drag-and-drop design, and attendee wallets.",
+      "language": "TypeScript",
+      "stars": 0,
+      "homepage": "https://shim-hq.vercel.app",
+      "topics": [],
+      "pushed_at": "2026-11-07T04:36:48Z",
+      "license": null
+    },
+    {
+      "name": "context-hyperdrive",
+      "description": "Cognitive intent amplifier, AST context shrinkwrapper, and deterministic prompt cache stabilizer for AI coding agents.",
+      "language": "Python",
+      "stars": 1,
+      "homepage": null,
+      "topics": [
+        "ai-agents",
+        "ast",
+        "claude-code",
+        "context-window",
+        "developer-tools",
+        "llm",
+        "prompt-caching",
+        "python",
+        "token-optimization"
+      ],
+      "pushed_at": "2026-11-03T11:30:31Z",
+      "license": "MIT"
+    },
+    {
+      "name": "kicode01",
+      "description": "Profile README — every number generated from the GitHub API and rendered as hand-built SVG.",
+      "language": "Python",
+      "stars": 0,
+      "homepage": null,
+      "topics": [],
+      "pushed_at": "2026-11-03T09:38:18Z",
+      "license": null
+    },
     {
       "name": "code-dissolver",
       "description": "AST static call-graph reachability and empirical production telemetry tree-shaker for AI agents.",
@@ -1621,36 +1709,6 @@
       "license": null
     },
     {
-      "name": "kicode01",
-      "description": "Profile README — every number generated from the GitHub API and rendered as hand-built SVG.",
-      "language": "Python",
-      "stars": 0,
-      "homepage": null,
-      "topics": [],
-      "pushed_at": "2026-11-02T12:22:12Z",
-      "license": null
-    },
-    {
-      "name": "blackmamba-lang",
-      "description": "Black Mamba (.bmb) — High-speed, zero-cost-abstraction programming language solving Python's speed limits. Write like Python, execute like C, compile anywhere.",
-      "language": "Python",
-      "stars": 2,
-      "homepage": "https://github.com/kicode01/blackmamba-lang",
-      "topics": [
-        "compiler",
-        "jit",
-        "performance",
-        "programming-language",
-        "python",
-        "systems-programming",
-        "webassembly",
-        "x86-64",
-        "zero-cost-abstractions"
-      ],
-      "pushed_at": "2026-10-30T16:22:55Z",
-      "license": "MIT"
-    },
-    {
       "name": "voltsense-iot",
       "description": "IoT-based occupancy-driven power monitoring and control.",
       "language": "JavaScript",
@@ -1676,52 +1734,6 @@
       ],
       "pushed_at": "2026-10-30T13:08:16Z",
       "license": "MIT"
-    },
-    {
-      "name": "typenscrape",
-      "description": "Mobile-first recipe app — offline searchable database in IndexedDB, Spoonacular lookup, and LLM generation with Groq-to-Gemini fallback.",
-      "language": "TypeScript",
-      "stars": 0,
-      "homepage": "https://typenscrape.web.app/",
-      "topics": [
-        "firebase",
-        "indexeddb",
-        "llm",
-        "pwa",
-        "react",
-        "typescript",
-        "vite"
-      ],
-      "pushed_at": "2026-10-30T12:33:51Z",
-      "license": "MIT"
-    },
-    {
-      "name": "shim-platform",
-      "description": "Cryptographic credential platform with instant verification, drag-and-drop design, and attendee wallets.",
-      "language": "TypeScript",
-      "stars": 0,
-      "homepage": "https://shim-hq.vercel.app",
-      "topics": [],
-      "pushed_at": "2026-10-30T12:07:37Z",
-      "license": null
-    },
-    {
-      "name": "nanobit",
-      "description": "Interactive 3D particle dust & optical depth gallery powered by WebGL2 and monocular depth AI",
-      "language": "HTML",
-      "stars": 1,
-      "homepage": "https://nanobit.vercel.app",
-      "topics": [
-        "creative-coding",
-        "depth-anything",
-        "generative-art",
-        "gpgpu",
-        "optical-depth",
-        "particle-system",
-        "webgl2"
-      ],
-      "pushed_at": "2026-10-30T11:37:27Z",
-      "license": "NOASSERTION"
     },
     {
       "name": "klyph-txt",
@@ -1854,8 +1866,8 @@
       "license": null
     }
   ],
-  "total_contributions": 557,
-  "commits": 539,
+  "total_contributions": 632,
+  "commits": 613,
   "prs": 1,
-  "repos_contributed": 19
+  "repos_contributed": 20
 }

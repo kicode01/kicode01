@@ -1,17 +1,39 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-hero-dark-static.svg?v=pixel8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-hero-light-static.svg?v=pixel8" />
+  <img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-hero-dark-static.svg?v=pixel8" width="100%" alt="kicode01's pixel studio" />
+</picture>
+
+<sub>The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
+
+<p>
+  <a href="https://kicode01.github.io/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://github.com/kicode01?tab=repositories">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://github.com/kicode01/kicode01/issues/new?title=Hi%20Kian">Contact</a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-hud-dark-static.svg?v=pixel8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-hud-light-static.svg?v=pixel8" />
+  <img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-hud-dark-static.svg?v=pixel8" width="100%" alt="Contributions, public repositories, stars and best streak" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-header-dark-static.svg?v=pixel8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-header-light-static.svg?v=pixel8" />
+  <img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-header-dark-static.svg?v=pixel8" width="100%" alt="Projects" />
+</picture>
+
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-hero-dark-static.svg?v=apple7"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-hero-light-static.svg?v=apple7"><img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-hero-light-static.svg?v=apple7" width="100%" alt="Kian — Computer Engineering · Systems &amp; Applied AI"></picture>
+  <a href="https://github.com/kicode01/blackmamba-lang" title="Black Mamba v2.1 — Python syntax compiled to native x86-64, WASM &amp; WebGPU (26.1x faster than CPython 3.14)"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-mamba-dark-static.svg?v=pixel8" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-mamba-light-static.svg?v=pixel8" /><img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-mamba-dark-static.svg?v=pixel8" width="49%" alt="blackmamba-lang" /></picture></a>&nbsp;<a href="https://shim-hq.vercel.app" title="Shim — Cryptographic credential platform with QR verification, attendee wallets &amp; font-metric kerning"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-shim-dark-static.svg?v=pixel8" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-shim-light-static.svg?v=pixel8" /><img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-shim-dark-static.svg?v=pixel8" width="49%" alt="shim-platform" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/kicode01/blackmamba-lang" title="Black Mamba v2.1 — Python syntax compiled to native x86-64, WASM &amp; WebGPU (26.1x faster than CPython 3.14)"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-mamba-dark-static.svg?v=apple7"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-mamba-light-static.svg?v=apple7"><img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-mamba-light-static.svg?v=apple7" width="49%" alt="Black Mamba Compiler"></picture></a>&nbsp;<a href="https://shim-hq.vercel.app" title="Shim — Cryptographic credential platform with QR verification, attendee wallets &amp; font-metric kerning"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-shim-dark-static.svg?v=apple7"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-shim-light-static.svg?v=apple7"><img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-shim-light-static.svg?v=apple7" width="49%" alt="Shim Platform"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://typenscrape.web.app/" title="TypenScrape — Offline-first recipe PWA with Groq to Gemini failover &amp; 16-chunk IndexedDB"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-typenscrape-dark-static.svg?v=apple7"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-typenscrape-light-static.svg?v=apple7"><img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-typenscrape-light-static.svg?v=apple7" width="49%" alt="TypenScrape"></picture></a>&nbsp;<a href="https://meemomini.web.app/" title="meemomini — Browser photo booth with on-device MediaPipe WASM segmentation (~18 ms/frame)"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-meemomini-dark-static.svg?v=apple7"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-meemomini-light-static.svg?v=apple7"><img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-meemomini-light-static.svg?v=apple7" width="49%" alt="meemomini"></picture></a>
+  <a href="https://typenscrape.web.app/" title="TypenScrape — Offline-first recipe PWA with Groq to Gemini failover &amp; 16-chunk IndexedDB"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-typenscrape-dark-static.svg?v=pixel8" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-typenscrape-light-static.svg?v=pixel8" /><img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-typenscrape-dark-static.svg?v=pixel8" width="49%" alt="typenscrape" /></picture></a>&nbsp;<a href="https://meemomini.web.app/" title="meemomini — Browser photo booth with on-device MediaPipe WASM segmentation (~18 ms/frame)"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-meemomini-dark-static.svg?v=pixel8" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-meemomini-light-static.svg?v=pixel8" /><img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/card-meemomini-dark-static.svg?v=pixel8" width="49%" alt="meemomini" /></picture></a>
 </p>
 
 <details>
-<summary><b>Project notes &amp; more builds</b> <sub>(Black Mamba v2.1, AI Agent Verification Suite, Shim, TypenScrape, meemomini, nanobit, toccata-os)</sub></summary>
+<summary><b>More repositories &amp; architecture notes</b> <sub>(Black Mamba v2.1, AI Agent Verification Suite, nanobit, toccata-os, VoltSense, klyph-txt)</sub></summary>
 <br>
 
 #### Compilers & Native Runtimes
@@ -37,52 +59,37 @@
 </details>
 
 <details>
-<summary><b>Speed benchmarks &amp; how the compiler works</b> <sub>(Black Mamba v2.1 JIT vs. CPython 3.14)</sub></summary>
+<summary><b>Compiler benchmarks &amp; activity charts</b> <sub>(Black Mamba v2.1 JIT vs. CPython 3.14 &amp; 12-month commit log)</sub></summary>
 <br>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-benchmark-dark-static.svg?v=apple7"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-benchmark-light-static.svg?v=apple7"><img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-benchmark-light-static.svg?v=apple7" width="100%" alt="Benchmark suite comparing Black Mamba JIT against CPython 3.14"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-benchmark-dark-static.svg?v=pixel8" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-benchmark-light-static.svg?v=pixel8" /><img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-benchmark-dark-static.svg?v=pixel8" width="100%" alt="Benchmark suite comparing Black Mamba JIT against CPython 3.14" /></picture>
 </p>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-topology-dark-static.svg?v=apple7"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-topology-light-static.svg?v=apple7"><img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-topology-light-static.svg?v=apple7" width="100%" alt="Black Mamba 5-stage compilation pipeline"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-topology-dark-static.svg?v=pixel8" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-topology-light-static.svg?v=pixel8" /><img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-topology-dark-static.svg?v=pixel8" width="100%" alt="Black Mamba 5-stage compilation pipeline" /></picture>
 </p>
-</details>
-
-<details>
-<summary><b>Coding activity &amp; recent commits</b> <sub>(12-month chart &amp; live repo feed)</sub></summary>
-<br>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-pulse-dark-static.svg?v=apple7"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-pulse-light-static.svg?v=apple7"><img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-pulse-light-static.svg?v=apple7" width="100%" alt="12-month contribution distribution"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-pulse-dark-static.svg?v=pixel8" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-pulse-light-static.svg?v=pixel8" /><img src="https://raw.githubusercontent.com/kicode01/kicode01/main/assets/sys-pulse-dark-static.svg?v=pixel8" width="100%" alt="12-month contribution distribution" /></picture>
 </p>
 
 <!-- signal:start -->
-**353 of 557** contributions landed in October alone.
+**353 of 632** contributions landed in October alone.
 <!-- signal:end -->
 
 Filter repositories by language:
 <!-- langs:start -->
-[`Python`](https://github.com/kicode01?tab=repositories&q=language%3APython) 10 &nbsp;·&nbsp; [`TypeScript`](https://github.com/kicode01?tab=repositories&q=language%3ATypeScript) 5 &nbsp;·&nbsp; [`HTML`](https://github.com/kicode01?tab=repositories&q=language%3AHTML) 4 &nbsp;·&nbsp; [`JavaScript`](https://github.com/kicode01?tab=repositories&q=language%3AJavaScript) 2 &nbsp;·&nbsp; [`CSS`](https://github.com/kicode01?tab=repositories&q=language%3ACSS) 1 &nbsp;·&nbsp; [`Jupyter Notebook`](https://github.com/kicode01?tab=repositories&q=language%3AJupyter%20Notebook) 1
+[`Python`](https://github.com/kicode01?tab=repositories&q=language%3APython) 11 &nbsp;·&nbsp; [`TypeScript`](https://github.com/kicode01?tab=repositories&q=language%3ATypeScript) 5 &nbsp;·&nbsp; [`HTML`](https://github.com/kicode01?tab=repositories&q=language%3AHTML) 4 &nbsp;·&nbsp; [`JavaScript`](https://github.com/kicode01?tab=repositories&q=language%3AJavaScript) 2 &nbsp;·&nbsp; [`CSS`](https://github.com/kicode01?tab=repositories&q=language%3ACSS) 1 &nbsp;·&nbsp; [`Jupyter Notebook`](https://github.com/kicode01?tab=repositories&q=language%3AJupyter%20Notebook) 1
 <!-- langs:end -->
 
 <!-- pulse:start -->
 ```
+blackmamba-lang      2195fbe  2026-11-08  feat(web): add full-stack reactive web framework mamba.web, bmb web CLI, and live cloud telemetry dashboard
+blackmamba-lang      60b23d9  2026-11-08  fix(inquisitor): add cp1252-safe print in terminal interview mode
+nanobit              f03a79b  2026-11-07  test(audit): optimize screenshot compositor fallback timeout to prevent stalls
+nanobit              2420034  2026-11-07  fix(substrate): synchronize ink class state on plate toggle for instant visual response
+shim-platform        f5593ac  2026-11-07  feat(validate): add live camera scanner & photo capture alongside image/PDF upload
+shim-platform        146a122  2026-11-07  fix(ui): prevent Status column and Issue Now button from wrapping/clipping in EventDetailsClient
+typenscrape          4c6dbce  2026-11-07  fix(ci): support process.env for CI runners and gracefully handle missing .env
 code-dissolver       3ca4e68  2026-11-03  feat: add automated AST stale feature flag inliner and branch pruner
-code-archeologist    e09c194  2026-11-03  feat: add coverage-guided corpus evolution and seed accumulator
-data-time-machine    ea07fe9  2026-11-03  feat: add adaptive replica lag rate-limiting and throughput controller
-spec-weaver          61a76b3  2026-11-03  feat: add continuous invariant discovery and mining engine
-agent-immune-system  eb27420  2026-11-03  feat: add automated adversarial vaccine generator and reverse-shell blocker
-llm-distiller        3f2edb6  2026-11-03  feat: add continuous trace ingestion and self-training loop
-toccata-os           4f39b34  2026-11-03  docs: state project status as under active development
-blackmamba-lang      b97839a  2026-10-30  feat(v2.1): Pillar 0 (In-Browser WASM Compiler, Jupyter Kernel, WebGPU/SPIR-V Backend, 0.4ms Serverless Deploy) + Consumer Playground Speed Duel
 ```
 <!-- pulse:end -->
 </details>
-
----
-
-<p align="center">
-  <sub>
-    <b>Portfolio:</b> <a href="https://kicode01.github.io/">kicode01.github.io</a> &nbsp;·&nbsp;
-    <b>Say hi:</b> <a href="https://github.com/kicode01/kicode01/issues/new?title=Hi%20Kian&body=Where%20I%20found%20you%3A%0A%0AWhat%20you%27re%20working%20on%3A%0A%0A">Open a prefilled issue ↗</a> &nbsp;·&nbsp;
-    <b>Visitor guestbook:</b> <a href="https://github.com/kicode01/kicode01/issues/new?template=telemetry_ping.yml&title=%5BTELEMETRY+PING%5D+from+%40your-handle">Leave a ping ↗</a>
-  </sub>
-</p>
