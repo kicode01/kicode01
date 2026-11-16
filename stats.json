@@ -3,38 +3,10 @@
   "name": null,
   "bio": "Computer Engineering student adept in software dev, system design, and teamwork. Eager to apply skills to build user-friendly apps and gain industry experience.",
   "created_at": "2023-11-14T14:34:31Z",
-  "public_repos": 28,
-  "followers": 2,
-  "total_stars": 14,
+  "public_repos": 31,
+  "followers": 1,
+  "total_stars": 33,
   "days": [
-    [
-      "2025-11-09",
-      0
-    ],
-    [
-      "2025-11-10",
-      0
-    ],
-    [
-      "2025-11-11",
-      0
-    ],
-    [
-      "2025-11-12",
-      0
-    ],
-    [
-      "2025-11-13",
-      0
-    ],
-    [
-      "2025-11-14",
-      0
-    ],
-    [
-      "2025-11-15",
-      0
-    ],
     [
       "2025-11-16",
       0
@@ -1081,7 +1053,7 @@
     ],
     [
       "2026-08-04",
-      3
+      6
     ],
     [
       "2026-08-05",
@@ -1469,15 +1441,42 @@
     ],
     [
       "2026-11-09",
-      49
+      50
+    ],
+    [
+      "2026-11-10",
+      6
+    ],
+    [
+      "2026-11-11",
+      20
+    ],
+    [
+      "2026-11-12",
+      34
+    ],
+    [
+      "2026-11-13",
+      6
+    ],
+    [
+      "2026-11-14",
+      18
+    ],
+    [
+      "2026-11-15",
+      56
+    ],
+    [
+      "2026-11-16",
+      21
     ]
   ],
   "lang_counts": {
-    "TypeScript": 5,
-    "Python": 11,
+    "TypeScript": 7,
+    "JavaScript": 3,
     "HTML": 4,
-    "JavaScript": 2,
-    "CSS": 1,
+    "Python": 11,
     "Jupyter Notebook": 1
   },
   "lang_colors": {
@@ -1496,27 +1495,39 @@
   },
   "cross_repo_commits": [
     {
-      "repo": "blackmamba-lang",
-      "sha": "cca90ca",
-      "msg": "feat(web): Complete pure TinyTalk (.tnt) web ecosystem and site compiler",
-      "date": "2026-11-09"
-    },
-    {
-      "repo": "blackmamba-lang",
-      "sha": "33c5cec",
-      "msg": "feat(web): Redesign entire TinyTalk web portal with Electric Cyan design system, telemetry dashboard, and pure .tnt docs",
-      "date": "2026-11-09"
+      "repo": "shim-platform",
+      "sha": "76e76d2",
+      "msg": "feat: add admin-gated experimental profile and icon editing",
+      "date": "2026-11-15"
     },
     {
       "repo": "shim-platform",
-      "sha": "ad14349",
-      "msg": "feat(auth): redirect unauthenticated studio and wallet visits to shim-hq/login",
+      "sha": "baaf68d",
+      "msg": "Remove redundant standalone logout icon beside Navbar account menu",
+      "date": "2026-11-15"
+    },
+    {
+      "repo": "nanobit",
+      "sha": "b587f76",
+      "msg": "chore(brand): simplify page and app title to 'nanobit'",
+      "date": "2026-11-11"
+    },
+    {
+      "repo": "nanobit",
+      "sha": "36dae91",
+      "msg": "fix(deploy): allow PWA icons and app artwork in vercelignore for production deployment",
+      "date": "2026-11-11"
+    },
+    {
+      "repo": "blackmamba-lang",
+      "sha": "dd1b8dc",
+      "msg": "fix(arena,studio): fix template literal ReferenceError in arena_client.js, add live output bar in studio, and fix Morphic canvas toolbar overlap",
       "date": "2026-11-09"
     },
     {
-      "repo": "shim-platform",
-      "sha": "334914e",
-      "msg": "fix(routing): redirect /dashboard and /portal to landing on shim-hq, and cleanly hand off auth to studio/wallet",
+      "repo": "blackmamba-lang",
+      "sha": "7900ed3",
+      "msg": "feat(website): redesign Web Arena, Morphic Studio, and Package Registry with unified navbar, live execution, and zero emojis",
       "date": "2026-11-09"
     },
     {
@@ -1530,31 +1541,86 @@
       "sha": "3f96927",
       "msg": "docs: use HTML5 video tag to remove attachment filename bar",
       "date": "2026-11-08"
-    },
-    {
-      "repo": "meemomini",
-      "sha": "ca54f09",
-      "msg": "Update README with user attachments link",
-      "date": "2026-11-08"
-    },
-    {
-      "repo": "nanobit",
-      "sha": "f03a79b",
-      "msg": "test(audit): optimize screenshot compositor fallback timeout to prevent stalls",
-      "date": "2026-11-07"
     }
   ],
-  "generated": "2026-11-09",
+  "generated": "2026-11-16",
   "repos": [
+    {
+      "name": "bareboard",
+      "description": "Boardview viewer for the browser — open .brd/.bdv/.bvr/.cad/.cst/.asc, trace a net, inspect a part. Offline PWA, classic WinForms look, phone-first.",
+      "language": "TypeScript",
+      "stars": 1,
+      "homepage": "https://bareboard.vercel.app",
+      "topics": [
+        "boardview",
+        "canvas",
+        "electronics",
+        "pcb",
+        "pwa",
+        "react",
+        "reverse-engineering",
+        "typescript"
+      ],
+      "pushed_at": "2026-11-16T12:42:36Z",
+      "license": "MIT"
+    },
+    {
+      "name": "practicly",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 1,
+      "homepage": "https://practicly-portal.vercel.app",
+      "topics": [],
+      "pushed_at": "2026-11-15T13:54:42Z",
+      "license": null
+    },
     {
       "name": "shim-platform",
       "description": "Cryptographic credential platform with instant verification, drag-and-drop design, and attendee wallets.",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "homepage": "https://shim-hq.vercel.app",
       "topics": [],
-      "pushed_at": "2026-11-09T12:36:40Z",
+      "pushed_at": "2026-11-15T12:32:07Z",
       "license": null
+    },
+    {
+      "name": "kicode01.github.io",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 1,
+      "homepage": "https://kicode01.github.io/",
+      "topics": [],
+      "pushed_at": "2026-11-15T11:41:19Z",
+      "license": null
+    },
+    {
+      "name": "achievement-walkthrough",
+      "description": "Small sandbox for the GitHub achievement walkthrough",
+      "language": null,
+      "stars": 1,
+      "homepage": null,
+      "topics": [],
+      "pushed_at": "2026-11-15T08:07:00Z",
+      "license": null
+    },
+    {
+      "name": "nanobit",
+      "description": "Interactive 3D particle dust & optical depth gallery powered by WebGL2 and monocular depth AI",
+      "language": "HTML",
+      "stars": 1,
+      "homepage": "https://nanobit.vercel.app",
+      "topics": [
+        "creative-coding",
+        "depth-anything",
+        "generative-art",
+        "gpgpu",
+        "optical-depth",
+        "particle-system",
+        "webgl2"
+      ],
+      "pushed_at": "2026-11-11T08:10:42Z",
+      "license": "NOASSERTION"
     },
     {
       "name": "tinytalk-lang",
@@ -1576,8 +1642,18 @@
         "x86-64",
         "zero-cost-abstractions"
       ],
-      "pushed_at": "2026-11-09T08:57:51Z",
+      "pushed_at": "2026-11-09T17:58:14Z",
       "license": "MIT"
+    },
+    {
+      "name": "kicode01",
+      "description": "Profile README — every number generated from the GitHub API and rendered as hand-built SVG.",
+      "language": "Python",
+      "stars": 1,
+      "homepage": null,
+      "topics": [],
+      "pushed_at": "2026-11-09T12:50:33Z",
+      "license": null
     },
     {
       "name": "meemomini",
@@ -1613,34 +1689,6 @@
       ],
       "pushed_at": "2026-11-08T10:20:25Z",
       "license": "MIT"
-    },
-    {
-      "name": "kicode01",
-      "description": "Profile README — every number generated from the GitHub API and rendered as hand-built SVG.",
-      "language": "Python",
-      "stars": 0,
-      "homepage": null,
-      "topics": [],
-      "pushed_at": "2026-11-08T07:19:20Z",
-      "license": null
-    },
-    {
-      "name": "nanobit",
-      "description": "Interactive 3D particle dust & optical depth gallery powered by WebGL2 and monocular depth AI",
-      "language": "HTML",
-      "stars": 1,
-      "homepage": "https://nanobit.vercel.app",
-      "topics": [
-        "creative-coding",
-        "depth-anything",
-        "generative-art",
-        "gpgpu",
-        "optical-depth",
-        "particle-system",
-        "webgl2"
-      ],
-      "pushed_at": "2026-11-07T16:48:44Z",
-      "license": "NOASSERTION"
     },
     {
       "name": "context-hyperdrive",
@@ -1726,7 +1774,7 @@
       "name": "toccata-os",
       "description": null,
       "language": "JavaScript",
-      "stars": 0,
+      "stars": 1,
       "homepage": "https://toccataos.vercel.app",
       "topics": [],
       "pushed_at": "2026-11-03T07:52:16Z",
@@ -1746,7 +1794,7 @@
       "name": "klyph-txt",
       "description": null,
       "language": "HTML",
-      "stars": 0,
+      "stars": 1,
       "homepage": null,
       "topics": [],
       "pushed_at": "2026-10-23T05:16:09Z",
@@ -1756,7 +1804,7 @@
       "name": "oppa-k-ramyeon-hub",
       "description": "Oppa K-Ramyeon Hub Website",
       "language": "HTML",
-      "stars": 0,
+      "stars": 1,
       "homepage": "http://oppakramyeonhub.great-site.net/",
       "topics": [],
       "pushed_at": "2026-09-13T10:35:33Z",
@@ -1766,7 +1814,7 @@
       "name": "aurakeys-storefront",
       "description": "An e-commerce storefront for bespoke mechanical keyboards. Built with Next.js 15, Shopify Storefront API, Tailwind CSS, and WebGL/Three.js.",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "homepage": "https://aurakeys-storefront.vercel.app",
       "topics": [],
       "pushed_at": "2026-09-10T09:26:00Z",
@@ -1776,27 +1824,17 @@
       "name": "employee-attendance-viewer",
       "description": "A modern desktop application built with Python and PySide6 for viewing, filtering, and exporting employee attendance records.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "homepage": null,
       "topics": [],
       "pushed_at": "2026-08-04T05:49:52Z",
       "license": "MIT"
     },
     {
-      "name": "kicode01.github.io",
-      "description": null,
-      "language": "CSS",
-      "stars": 0,
-      "homepage": "https://kicode01.github.io/",
-      "topics": [],
-      "pushed_at": "2026-07-12T16:59:09Z",
-      "license": null
-    },
-    {
       "name": "KiCode01_Projects",
       "description": null,
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "homepage": null,
       "topics": [],
       "pushed_at": "2025-06-15T16:50:38Z",
@@ -1806,7 +1844,7 @@
       "name": "Data-Structures-and-Algorithm-Projects",
       "description": "Provided activities and projects in the given course. (You can see the detailed one in the unpinned repos.)",
       "language": null,
-      "stars": 0,
+      "stars": 1,
       "homepage": "",
       "topics": [],
       "pushed_at": "2025-06-13T15:19:39Z",
@@ -1816,7 +1854,7 @@
       "name": "Object-Oriented-Programming-Projects",
       "description": "Provided activities and projects in the given course.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "homepage": "",
       "topics": [],
       "pushed_at": "2025-06-13T15:10:25Z",
@@ -1826,7 +1864,7 @@
       "name": "Programming-Logics-and-Design-Projects",
       "description": "Provided activities and projects in the given course.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "homepage": null,
       "topics": [],
       "pushed_at": "2025-06-13T14:41:54Z",
@@ -1836,7 +1874,7 @@
       "name": "Data-Structures-and-Algorithm-Group-Project",
       "description": "Group Project in Data Structures and Algorithm",
       "language": "HTML",
-      "stars": 0,
+      "stars": 1,
       "homepage": "",
       "topics": [],
       "pushed_at": "2025-01-31T13:44:07Z",
@@ -1846,7 +1884,7 @@
       "name": "Data-Structure-and-Algorithm-Lab-3",
       "description": null,
       "language": "Jupyter Notebook",
-      "stars": 0,
+      "stars": 1,
       "homepage": null,
       "topics": [],
       "pushed_at": "2024-10-06T15:49:32Z",
@@ -1856,7 +1894,7 @@
       "name": "Data-Structure-and-Algorithm-Lab-2",
       "description": null,
       "language": null,
-      "stars": 0,
+      "stars": 1,
       "homepage": null,
       "topics": [],
       "pushed_at": "2024-09-30T03:47:07Z",
@@ -1866,15 +1904,15 @@
       "name": "Data-Structure-and-Algorithm-Lab-1",
       "description": "Lab Activity: Python Review ",
       "language": null,
-      "stars": 0,
+      "stars": 1,
       "homepage": null,
       "topics": [],
       "pushed_at": "2024-09-20T12:18:57Z",
       "license": null
     }
   ],
-  "total_contributions": 714,
-  "commits": 694,
-  "prs": 1,
-  "repos_contributed": 20
+  "total_contributions": 879,
+  "commits": 839,
+  "prs": 3,
+  "repos_contributed": 23
 }
