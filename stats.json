@@ -3,38 +3,10 @@
   "name": null,
   "bio": "Computer Engineering student adept in software dev, system design, and teamwork. Eager to apply skills to build user-friendly apps and gain industry experience.",
   "created_at": "2023-11-14T14:34:31Z",
-  "public_repos": 31,
-  "followers": 1,
-  "total_stars": 33,
+  "public_repos": 33,
+  "followers": 0,
+  "total_stars": 34,
   "days": [
-    [
-      "2025-11-16",
-      0
-    ],
-    [
-      "2025-11-17",
-      0
-    ],
-    [
-      "2025-11-18",
-      0
-    ],
-    [
-      "2025-11-19",
-      0
-    ],
-    [
-      "2025-11-20",
-      0
-    ],
-    [
-      "2025-11-21",
-      0
-    ],
-    [
-      "2025-11-22",
-      0
-    ],
     [
       "2025-11-23",
       0
@@ -1417,11 +1389,11 @@
     ],
     [
       "2026-11-03",
-      43
+      44
     ],
     [
       "2026-11-04",
-      0
+      1
     ],
     [
       "2026-11-05",
@@ -1469,12 +1441,40 @@
     ],
     [
       "2026-11-16",
-      21
+      24
+    ],
+    [
+      "2026-11-17",
+      63
+    ],
+    [
+      "2026-11-18",
+      18
+    ],
+    [
+      "2026-11-19",
+      2
+    ],
+    [
+      "2026-11-20",
+      4
+    ],
+    [
+      "2026-11-21",
+      20
+    ],
+    [
+      "2026-11-22",
+      6
+    ],
+    [
+      "2026-11-23",
+      10
     ]
   ],
   "lang_counts": {
-    "TypeScript": 7,
-    "JavaScript": 3,
+    "TypeScript": 9,
+    "JavaScript": 2,
     "HTML": 4,
     "Python": 11,
     "Jupyter Notebook": 1
@@ -1543,8 +1543,79 @@
       "date": "2026-11-08"
     }
   ],
-  "generated": "2026-11-16",
+  "generated": "2026-11-23",
   "repos": [
+    {
+      "name": "designsourcebook",
+      "description": "A provenance-tracked registry of 417 design systems (36,641 tokens, 7,627 brand logos) with CLI, MCP server, Serverless API & 4-tool Design Studio",
+      "language": "TypeScript",
+      "stars": 1,
+      "homepage": "https://designsourcebook.vercel.app",
+      "topics": [
+        "brand-guidelines",
+        "design-systems",
+        "design-tokens",
+        "dtcg",
+        "logo-maker",
+        "mcp",
+        "oklch",
+        "tailwind",
+        "webgl2"
+      ],
+      "pushed_at": "2026-11-23T13:45:52Z",
+      "license": "MIT"
+    },
+    {
+      "name": "smelt",
+      "description": null,
+      "language": null,
+      "stars": 0,
+      "homepage": null,
+      "topics": [],
+      "pushed_at": "2026-11-21T17:23:07Z",
+      "license": null
+    },
+    {
+      "name": "trueglass",
+      "description": "True liquid glass for the web — zero-dependency optical refraction engine & UI component suite with Snell bezel bending, chromatic dispersion, droplet fusion & adaptive contrast.",
+      "language": "TypeScript",
+      "stars": 1,
+      "homepage": "https://trueglass.vercel.app",
+      "topics": [
+        "backdrop-filter",
+        "design-system",
+        "fluid-glass",
+        "glassmorphism",
+        "liquid-glass",
+        "refraction",
+        "typescript",
+        "ui-components",
+        "webgl2",
+        "zero-dependency"
+      ],
+      "pushed_at": "2026-11-21T09:13:11Z",
+      "license": "MIT"
+    },
+    {
+      "name": "skillsourcebook",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 1,
+      "homepage": "https://skillsourcebook.vercel.app",
+      "topics": [],
+      "pushed_at": "2026-11-18T06:15:22Z",
+      "license": null
+    },
+    {
+      "name": "practicly",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 1,
+      "homepage": "https://practicly-portal.vercel.app",
+      "topics": [],
+      "pushed_at": "2026-11-18T05:42:11Z",
+      "license": null
+    },
     {
       "name": "bareboard",
       "description": "Boardview viewer for the browser — open .brd/.bdv/.bvr/.cad/.cst/.asc, trace a net, inspect a part. Offline PWA, classic WinForms look, phone-first.",
@@ -1561,17 +1632,17 @@
         "reverse-engineering",
         "typescript"
       ],
-      "pushed_at": "2026-11-16T12:42:36Z",
+      "pushed_at": "2026-11-16T12:44:07Z",
       "license": "MIT"
     },
     {
-      "name": "practicly",
-      "description": null,
-      "language": "JavaScript",
+      "name": "kicode01",
+      "description": "Profile README — every number generated from the GitHub API and rendered as hand-built SVG.",
+      "language": "Python",
       "stars": 1,
-      "homepage": "https://practicly-portal.vercel.app",
+      "homepage": null,
       "topics": [],
-      "pushed_at": "2026-11-15T13:54:42Z",
+      "pushed_at": "2026-11-16T12:43:28Z",
       "license": null
     },
     {
@@ -1582,16 +1653,6 @@
       "homepage": "https://shim-hq.vercel.app",
       "topics": [],
       "pushed_at": "2026-11-15T12:32:07Z",
-      "license": null
-    },
-    {
-      "name": "kicode01.github.io",
-      "description": null,
-      "language": "TypeScript",
-      "stars": 1,
-      "homepage": "https://kicode01.github.io/",
-      "topics": [],
-      "pushed_at": "2026-11-15T11:41:19Z",
       "license": null
     },
     {
@@ -1644,16 +1705,6 @@
       ],
       "pushed_at": "2026-11-09T17:58:14Z",
       "license": "MIT"
-    },
-    {
-      "name": "kicode01",
-      "description": "Profile README — every number generated from the GitHub API and rendered as hand-built SVG.",
-      "language": "Python",
-      "stars": 1,
-      "homepage": null,
-      "topics": [],
-      "pushed_at": "2026-11-09T12:50:33Z",
-      "license": null
     },
     {
       "name": "meemomini",
@@ -1769,16 +1820,6 @@
       "topics": [],
       "pushed_at": "2026-11-03T09:06:50Z",
       "license": "MIT"
-    },
-    {
-      "name": "toccata-os",
-      "description": null,
-      "language": "JavaScript",
-      "stars": 1,
-      "homepage": "https://toccataos.vercel.app",
-      "topics": [],
-      "pushed_at": "2026-11-03T07:52:16Z",
-      "license": null
     },
     {
       "name": "voltsense-iot",
@@ -1911,8 +1952,8 @@
       "license": null
     }
   ],
-  "total_contributions": 879,
-  "commits": 839,
+  "total_contributions": 1007,
+  "commits": 835,
   "prs": 3,
-  "repos_contributed": 23
+  "repos_contributed": 24
 }
