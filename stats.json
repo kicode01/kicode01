@@ -8,34 +8,6 @@
   "total_stars": 34,
   "days": [
     [
-      "2025-11-23",
-      0
-    ],
-    [
-      "2025-11-24",
-      0
-    ],
-    [
-      "2025-11-25",
-      0
-    ],
-    [
-      "2025-11-26",
-      0
-    ],
-    [
-      "2025-11-27",
-      0
-    ],
-    [
-      "2025-11-28",
-      0
-    ],
-    [
-      "2025-11-29",
-      0
-    ],
-    [
       "2025-11-30",
       0
     ],
@@ -1470,6 +1442,34 @@
     [
       "2026-11-23",
       10
+    ],
+    [
+      "2026-11-24",
+      14
+    ],
+    [
+      "2026-11-25",
+      14
+    ],
+    [
+      "2026-11-26",
+      38
+    ],
+    [
+      "2026-11-27",
+      13
+    ],
+    [
+      "2026-11-28",
+      9
+    ],
+    [
+      "2026-11-29",
+      8
+    ],
+    [
+      "2026-11-30",
+      17
     ]
   ],
   "lang_counts": {
@@ -1496,15 +1496,15 @@
   "cross_repo_commits": [
     {
       "repo": "shim-platform",
-      "sha": "76e76d2",
-      "msg": "feat: add admin-gated experimental profile and icon editing",
-      "date": "2026-11-15"
+      "sha": "b83ec7c",
+      "msg": "feat(support): add Others issue type with optional topic and dashboard styling",
+      "date": "2026-11-26"
     },
     {
       "repo": "shim-platform",
-      "sha": "baaf68d",
-      "msg": "Remove redundant standalone logout icon beside Navbar account menu",
-      "date": "2026-11-15"
+      "sha": "746ab07",
+      "msg": "feat(credentials): add validity date column, inline editing, and Check-In QR labels",
+      "date": "2026-11-26"
     },
     {
       "repo": "nanobit",
@@ -1543,7 +1543,7 @@
       "date": "2026-11-08"
     }
   ],
-  "generated": "2026-11-23",
+  "generated": "2026-11-30",
   "repos": [
     {
       "name": "designsourcebook",
@@ -1562,8 +1562,38 @@
         "tailwind",
         "webgl2"
       ],
-      "pushed_at": "2026-11-23T13:45:52Z",
+      "pushed_at": "2026-11-30T14:39:53Z",
       "license": "MIT"
+    },
+    {
+      "name": "practicly",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 1,
+      "homepage": "https://practicly-portal.vercel.app",
+      "topics": [],
+      "pushed_at": "2026-11-29T15:58:37Z",
+      "license": null
+    },
+    {
+      "name": "shim-platform",
+      "description": "Cryptographic credential platform with instant verification, drag-and-drop design, and attendee wallets.",
+      "language": "TypeScript",
+      "stars": 1,
+      "homepage": "https://shim-hq.vercel.app",
+      "topics": [],
+      "pushed_at": "2026-11-26T16:32:57Z",
+      "license": null
+    },
+    {
+      "name": "kicode01",
+      "description": "Profile README — every number generated from the GitHub API and rendered as hand-built SVG.",
+      "language": "Python",
+      "stars": 1,
+      "homepage": null,
+      "topics": [],
+      "pushed_at": "2026-11-23T14:36:03Z",
+      "license": null
     },
     {
       "name": "smelt",
@@ -1607,16 +1637,6 @@
       "license": null
     },
     {
-      "name": "practicly",
-      "description": null,
-      "language": "JavaScript",
-      "stars": 1,
-      "homepage": "https://practicly-portal.vercel.app",
-      "topics": [],
-      "pushed_at": "2026-11-18T05:42:11Z",
-      "license": null
-    },
-    {
       "name": "bareboard",
       "description": "Boardview viewer for the browser — open .brd/.bdv/.bvr/.cad/.cst/.asc, trace a net, inspect a part. Offline PWA, classic WinForms look, phone-first.",
       "language": "TypeScript",
@@ -1634,26 +1654,6 @@
       ],
       "pushed_at": "2026-11-16T12:44:07Z",
       "license": "MIT"
-    },
-    {
-      "name": "kicode01",
-      "description": "Profile README — every number generated from the GitHub API and rendered as hand-built SVG.",
-      "language": "Python",
-      "stars": 1,
-      "homepage": null,
-      "topics": [],
-      "pushed_at": "2026-11-16T12:43:28Z",
-      "license": null
-    },
-    {
-      "name": "shim-platform",
-      "description": "Cryptographic credential platform with instant verification, drag-and-drop design, and attendee wallets.",
-      "language": "TypeScript",
-      "stars": 1,
-      "homepage": "https://shim-hq.vercel.app",
-      "topics": [],
-      "pushed_at": "2026-11-15T12:32:07Z",
-      "license": null
     },
     {
       "name": "achievement-walkthrough",
@@ -1952,8 +1952,8 @@
       "license": null
     }
   ],
-  "total_contributions": 1007,
-  "commits": 835,
+  "total_contributions": 1120,
+  "commits": 838,
   "prs": 3,
   "repos_contributed": 24
 }
