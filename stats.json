@@ -8,34 +8,6 @@
   "total_stars": 34,
   "days": [
     [
-      "2025-11-30",
-      0
-    ],
-    [
-      "2025-12-01",
-      0
-    ],
-    [
-      "2025-12-02",
-      0
-    ],
-    [
-      "2025-12-03",
-      0
-    ],
-    [
-      "2025-12-04",
-      0
-    ],
-    [
-      "2025-12-05",
-      0
-    ],
-    [
-      "2025-12-06",
-      0
-    ],
-    [
       "2025-12-07",
       0
     ],
@@ -1470,6 +1442,34 @@
     [
       "2026-11-30",
       17
+    ],
+    [
+      "2026-12-01",
+      1
+    ],
+    [
+      "2026-12-02",
+      18
+    ],
+    [
+      "2026-12-03",
+      4
+    ],
+    [
+      "2026-12-04",
+      66
+    ],
+    [
+      "2026-12-05",
+      12
+    ],
+    [
+      "2026-12-06",
+      2
+    ],
+    [
+      "2026-12-07",
+      1
     ]
   ],
   "lang_counts": {
@@ -1496,15 +1496,15 @@
   "cross_repo_commits": [
     {
       "repo": "shim-platform",
-      "sha": "b83ec7c",
-      "msg": "feat(support): add Others issue type with optional topic and dashboard styling",
-      "date": "2026-11-26"
+      "sha": "f38d9f5",
+      "msg": "ui: unify Support, Users, and Audit tables and align cross-role visual polish",
+      "date": "2026-12-04"
     },
     {
       "repo": "shim-platform",
-      "sha": "746ab07",
-      "msg": "feat(credentials): add validity date column, inline editing, and Check-In QR labels",
-      "date": "2026-11-26"
+      "sha": "ea8e3f7",
+      "msg": "ui: restore click-to-confirm in ConfirmDialog and remove HoldToConfirmButton",
+      "date": "2026-12-04"
     },
     {
       "repo": "nanobit",
@@ -1543,7 +1543,7 @@
       "date": "2026-11-08"
     }
   ],
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "repos": [
     {
       "name": "designsourcebook",
@@ -1562,18 +1562,8 @@
         "tailwind",
         "webgl2"
       ],
-      "pushed_at": "2026-11-30T14:39:53Z",
+      "pushed_at": "2026-12-07T14:20:51Z",
       "license": "MIT"
-    },
-    {
-      "name": "practicly",
-      "description": null,
-      "language": "JavaScript",
-      "stars": 1,
-      "homepage": "https://practicly-portal.vercel.app",
-      "topics": [],
-      "pushed_at": "2026-11-29T15:58:37Z",
-      "license": null
     },
     {
       "name": "shim-platform",
@@ -1582,7 +1572,7 @@
       "stars": 1,
       "homepage": "https://shim-hq.vercel.app",
       "topics": [],
-      "pushed_at": "2026-11-26T16:32:57Z",
+      "pushed_at": "2026-12-04T19:59:54Z",
       "license": null
     },
     {
@@ -1592,7 +1582,17 @@
       "stars": 1,
       "homepage": null,
       "topics": [],
-      "pushed_at": "2026-11-23T14:36:03Z",
+      "pushed_at": "2026-11-30T15:24:35Z",
+      "license": null
+    },
+    {
+      "name": "practicly",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 1,
+      "homepage": "https://practicly-portal.vercel.app",
+      "topics": [],
+      "pushed_at": "2026-11-29T15:58:37Z",
       "license": null
     },
     {
@@ -1952,8 +1952,8 @@
       "license": null
     }
   ],
-  "total_contributions": 1120,
-  "commits": 838,
+  "total_contributions": 1224,
+  "commits": 852,
   "prs": 3,
   "repos_contributed": 24
 }
